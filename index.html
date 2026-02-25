@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Honey Srivastava | Portfolio</title>
+    <meta
+      name="description"
+      content="Interactive portfolio of Honey Srivastava featuring work, projects, blog, education, testimonials, and contact details."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="container nav-wrap">
+        <a class="brand" href="#top">Honey<span>.</span></a>
+        <button class="menu-btn" type="button" aria-label="Toggle navigation">
+          ☰
+        </button>
+        <nav class="site-nav" aria-label="Primary Navigation">
+          <a href="#work">Work</a>
+          <a href="#projects">Projects</a>
+          <a href="#blog">Blog</a>
+          <a href="#education">Education</a>
+          <a href="#testimonials">In Their Words</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Portfolio</p>
+            <h1>Building meaningful digital experiences.</h1>
+            <p class="subtitle">
+              I am Honey Srivastava — a developer who loves turning ideas into
+              clean, scalable and user-friendly products.
+            </p>
+            <div class="hero-actions">
+              <a class="btn primary" href="#projects">View Projects</a>
+              <a class="btn ghost" href="#contact">Let's Connect</a>
+            </div>
+          </div>
+          <div class="stats-card">
+            <h2>Quick Highlights</h2>
+            <ul>
+              <li><strong>10+</strong> projects built</li>
+              <li><strong>4</strong> internships & roles</li>
+              <li><strong>3</strong> hackathon participations</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="work">
+        <div class="container">
+          <p class="eyebrow">Work</p>
+          <h2>Experience that shaped me</h2>
+          <div class="timeline">
+            <article class="timeline-item">
+              <h3>Frontend Developer Intern</h3>
+              <p class="meta">Tech Company · 2024</p>
+              <p>
+                Built responsive UI modules, reduced load times, and improved
+                accessibility scores for production components.
+              </p>
+            </article>
+            <article class="timeline-item">
+              <h3>Freelance Web Developer</h3>
+              <p class="meta">Client Projects · 2023–Present</p>
+              <p>
+                Delivered landing pages and dashboard interfaces for small
+                businesses and student organizations.
+              </p>
+            </article>
+            <article class="timeline-item">
+              <h3>Open Source Contributor</h3>
+              <p class="meta">Community · Ongoing</p>
+              <p>
+                Contributed bug fixes and documentation improvements to
+                JavaScript and Python-based projects.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <p class="eyebrow">Projects</p>
+          <h2>Things I have built</h2>
+          <div class="project-filters" role="tablist" aria-label="Project filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+            <button class="filter-btn" data-filter="ai">AI</button>
+            <button class="filter-btn" data-filter="design">Design</button>
+          </div>
+          <div class="projects-grid">
+            <article class="card" data-category="web">
+              <h3>Portfolio Generator</h3>
+              <p>
+                A customizable portfolio template with markdown-based content and
+                one-click deployment.
+              </p>
+            </article>
+            <article class="card" data-category="ai">
+              <h3>Interview Prep Assistant</h3>
+              <p>
+                NLP-based chatbot to practice interview questions with instant
+                feedback.
+              </p>
+            </article>
+            <article class="card" data-category="design">
+              <h3>Campus Event Branding</h3>
+              <p>
+                Visual identity and responsive microsite for college technical
+                fest.
+              </p>
+            </article>
+            <article class="card" data-category="web ai">
+              <h3>Task Tracker with Insights</h3>
+              <p>
+                Productivity app with smart summaries and progress analytics.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="blog">
+        <div class="container">
+          <p class="eyebrow">Blog</p>
+          <h2>Latest writing</h2>
+          <div class="accordion">
+            <article class="accordion-item open">
+              <button class="accordion-trigger" type="button">
+                How I approach frontend architecture
+              </button>
+              <div class="accordion-content">
+                <p>
+                  A practical guide to structuring scalable component systems,
+                  naming conventions, and state strategy.
+                </p>
+              </div>
+            </article>
+            <article class="accordion-item">
+              <button class="accordion-trigger" type="button">
+                Lessons from shipping my first production app
+              </button>
+              <div class="accordion-content">
+                <p>
+                  From planning to deployment, here are the things I wish I knew
+                  before my first launch.
+                </p>
+              </div>
+            </article>
+            <article class="accordion-item">
+              <button class="accordion-trigger" type="button">
+                Writing better project documentation
+              </button>
+              <div class="accordion-content">
+                <p>
+                  Documentation isn't overhead — it's a multiplier for team
+                  clarity and shipping velocity.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="education">
+        <div class="container">
+          <p class="eyebrow">Education</p>
+          <h2>Academic background</h2>
+          <div class="education-grid">
+            <article class="card">
+              <h3>B.Tech in Computer Science</h3>
+              <p>XYZ Institute of Technology · 2021–2025</p>
+              <p>Focus: Data Structures, Web Systems, and Machine Learning.</p>
+            </article>
+            <article class="card">
+              <h3>Relevant Certifications</h3>
+              <p>Google UX Design, Meta Frontend, AWS Cloud Foundations.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="testimonials">
+        <div class="container">
+          <p class="eyebrow">In Their Words</p>
+          <h2>What people say</h2>
+          <div class="testimonial-box">
+            <p id="quote">
+              “Honey is detail-oriented and incredibly dependable with project
+              deadlines.”
+            </p>
+            <p id="author">— Team Lead, Internship Project</p>
+            <button class="btn ghost" id="next-testimonial" type="button">
+              Next Quote
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <p class="eyebrow">Contact</p>
+          <h2>Let's build something together</h2>
+          <form class="contact-form" id="contact-form" novalidate>
+            <label>
+              Name
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required />
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="4" required></textarea>
+            </label>
+            <button class="btn primary" type="submit">Send Message</button>
+            <p class="form-message" id="form-message" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Honey Srivastava. Built for GitHub Pages.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
